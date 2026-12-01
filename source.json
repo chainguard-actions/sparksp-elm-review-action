@@ -4,8 +4,13 @@
   "version": "v1.0.9",
   "commit_sha": "18746f62cd40c1d061287e10beac4d9436d48e37",
   "url": "https://github.com/sparksp/elm-review-action",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
-  "test_agent_version": "1",
-  "harden_agent_version": "1"
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/sparksp/elm-review-action/v1.0.9/sha256-580423d325990ad7918a7bb9aefb26581c21485eab564f7d52b2defb4c04dd35.tar.gz",
+    "sha256": "580423d325990ad7918a7bb9aefb26581c21485eab564f7d52b2defb4c04dd35",
+    "size_bytes": 183077
+  }
 }
